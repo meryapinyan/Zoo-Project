@@ -31,7 +31,8 @@ public:
 
     virtual void PrintInfo() const {
         std::cout << "ID :" << id << std::endl;
-        std::cout << "Name :" << name << std::endl;            std::cout << "Age :" << age << std::endl;
+        std::cout << "Name :" << name << std::endl;            
+        std::cout << "Age :" << age << std::endl;
         std::cout << "Health :" <<health <<std::endl;
         std::cout << "Hunger :" <<hunger << std::endl;
     }
